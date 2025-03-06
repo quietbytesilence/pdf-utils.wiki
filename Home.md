@@ -5,9 +5,9 @@ _Welcome to the pdf-utils wiki!_
 Este repositório contém três scripts Python para manipulação de PDFs. Cada script tem uma função específica, desde a contagem de páginas e geração de relatórios até a busca de termos em PDFs e a concatenação de arquivos PDF com rodapés personalizados.
 
 ## Índice
-1. [Contador de PDFs e Páginas](#contador-de-pdfs-e-páginas)
-2. [Buscador de Termos em PDFs](#buscador-de-termos-em-pdfs)
-3. [Concatenador de PDFs com Rodapé](#concatenador-de-pdfs-com-rodapé)
+1. [Contador de PDFs e Páginas](https://github.com/quietbytesilence/pdf-utils/wiki#1-contador-de-pdfs-e-p%C3%A1ginas)
+2. [Buscador de Termos em PDFs](https://github.com/quietbytesilence/pdf-utils/wiki#2-buscador-de-termos-em-pdfs)
+3. [Concatenador de PDFs com Rodapé](https://github.com/quietbytesilence/pdf-utils/wiki#3-concatenador-de-pdfs-com-rodap%C3%A9)
 
 ---
 
